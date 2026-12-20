@@ -2,6 +2,9 @@
 
 STM32 firmware for underwater robot control. The included SGA demo targets the **STM32F103VC** and provides four independent PWM channels for thruster control.
 
+> **Before connecting motors**
+> The user loop starts the four-channel thruster demo automatically and repeats it after a two-second delay. Keep propulsion power disconnected while testing the firmware.
+
 ## Follow the control code
 
 1. [Application entry point](SGA_Demo-main/Apply/Logic/Src/main.c) shows the system and user initialization sequence.
